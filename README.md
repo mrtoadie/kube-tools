@@ -3,7 +3,7 @@
 <div align="center">
     <img src="assets/img/header.svg" alt="kube-tools — Terminal-first Kubernetes CLI collection" >
 
-![badge-go](https://img.shields.io/badge/Go-00ADD5?style=flat-square&logo=go&logoColor=white) ![badge-k8s](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![badge-cli](https://img.shields.io/badge/CLI-Terminal--first-76B900?style=flat-square) ![badge-platform](https://img.shields.io/badge/Platforms-amd64%20%7C%20arm64-181717?style=flat-square)
+![badge-go](https://img.shields.io/badge/Go-00ADD5?style=flat-square&logo=go&logoColor=white) ![badge-k8s](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![badge-cli](https://img.shields.io/badge/CLI-Terminal--first-76B900?style=flat-square) ![Platform](https://img.shields.io/badge/platform-linux%20amd64%20%7C%20arm64-blue?style=flat-square&logo=linux&logoColor=white)
 
 **A growing collection of lightweight, terminal-first CLI tools for Kubernetes operators — built and battle-tested on a real homelab cluster.**
 
@@ -28,25 +28,25 @@ All tools:
 
 Audits a cluster across ~11 weighted categories (control-plane health, pod restarts, PDBs, quotas, PSA labels, PV hygiene, backups …) and produces a color-graded readiness score, as terminal output or Markdown report.
 
-[![clustercheck-release](https://img.shields.io/github/v/release/mrtoadie/go-clustercheck?style=flat-square&label=release)](https://github.com/mrtoadie/go-clustercheck/releases) [![clustercheck-downloads](https://img.shields.io/github/downloads/mrtoadie/go-clustercheck/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-clustercheck/releases)
+[![clustercheck-release](https://img.shields.io/github/v/release/mrtoadie/go-clustercheck?style=flat-square&label=release)](https://github.com/mrtoadie/go-clustercheck/releases) [![clustercheck-downloads](https://img.shields.io/github/downloads/mrtoadie/go-clustercheck/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-clustercheck/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-clustercheck?label=Stars&style=flat-square&logo=github&logoColor=white)
 
 ### [go-kubediff](https://github.com/mrtoadie/go-kubediff) — Snapshot & compare
 
 Takes point-in-time snapshots of your cluster's workloads and diffs the two most recent ones — spot drift, unintended changes and renegade rollouts before they bite.
 
-[![kubediff-release](https://img.shields.io/github/v/release/mrtoadie/go-kubediff?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubediff/releases) [![kubediff-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubediff/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubediff/releases)
+[![kubediff-release](https://img.shields.io/github/v/release/mrtoadie/go-kubediff?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubediff/releases) [![kubediff-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubediff/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubediff/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-kubediff?label=Stars&style=flat-square&logo=github&logoColor=white)
 
 ### [go-kubecontext-switcher](https://github.com/mrtoadie/go-kubecontext-switcher) — Contexts, without the typing
 
 An interactive selector (Charm `huh`) for your kubeconfig contexts: list, pick, switch — faster than `kubectl config use-context`, friendlier than muscle memory.
 
-[![kubecontext-release](https://img.shields.io/github/v/release/mrtoadie/go-kubecontext-switcher?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) [![kubecontext-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubecontext-switcher/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubecontext-switcher/releases)
+[![kubecontext-release](https://img.shields.io/github/v/release/mrtoadie/go-kubecontext-switcher?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) [![kubecontext-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubecontext-switcher/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-kubecontext-switcher?label=Stars&style=flat-square&logo=github&logoColor=white)
 
 ### [go-velero-manager](https://github.com/mrtoadie/go-velero-manager) — Backups under control
 
 Interactive management for Velero backups and schedules: browse, trigger, edit retention, separate manual vs. scheduled backups — all from one TUI.
 
-[![veleromanager-release](https://img.shields.io/github/v/release/mrtoadie/go-velero-manager?style=flat-square&label=release)](https://github.com/mrtoadie/go-velero-manager/releases) [![veleromanager-downloads](https://img.shields.io/github/downloads/mrtoadie/go-velero-manager/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-velero-manager/releases)
+[![veleromanager-release](https://img.shields.io/github/v/release/mrtoadie/go-velero-manager?style=flat-square&label=release)](https://github.com/mrtoadie/go-velero-manager/releases) [![veleromanager-downloads](https://img.shields.io/github/downloads/mrtoadie/go-velero-manager/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-velero-manager/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-velero-manager?label=Stars&style=flat-square&logo=github&logoColor=white)
 
 <!-- ### Next tool — coming soon
 Description. -->
