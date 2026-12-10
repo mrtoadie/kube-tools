@@ -1,7 +1,7 @@
 # ⎈ kube-tools
 
 <div align="center">
-    <img src="assets/img/header.svg" alt="kube-tools — Terminal-first Kubernetes CLI collection" width="720">
+    <img src="assets/img/header.svg" alt="kube-tools — Terminal-first Kubernetes CLI collection" >
 
 ![badge-go](https://img.shields.io/badge/Go-00ADD5?style=flat-square&logo=go&logoColor=white) ![badge-k8s](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![badge-cli](https://img.shields.io/badge/CLI-Terminal--first-76B900?style=flat-square) ![badge-platform](https://img.shields.io/badge/Platforms-amd64%20%7C%20arm64-181717?style=flat-square)
 
