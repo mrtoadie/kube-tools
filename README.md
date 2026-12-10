@@ -17,10 +17,10 @@ Every tool in here started the same way: I hit a recurring problem running my k3
 
 All tools:
 
-- 🪶 **Zero-install Go binaries** — static compilation, `CGO_ENABLED=0`, stripped & UPX-compressed where it helps
-- 🔌 **Nothing leaves your machine** — all data stays local, no telemetry, no phone-home
-- 🍓 **Run anywhere** — tested on Arch Linux (amd64) and Raspberry Pi OS (arm64)
-- 🧪 **Open-source** — MIT-licensed (adjust to your actual license!)
+- **Zero-install Go binaries** — static compilation, `CGO_ENABLED=0`, stripped & UPX-compressed where it helps
+- **Nothing leaves your machine** — all data stays local, no telemetry, no phone-home
+- **Run anywhere** — tested on Arch Linux (amd64) and Raspberry Pi OS (arm64)
+- **Open-source** — MIT-licensed
 
 ## The tools
 
@@ -65,10 +65,6 @@ Arch Linux users can grab the AUR packages instead (`kubecontext` and friends).
 ## Why a collection repo?
 
 The individual tools live in their own repositories — independent releases, clean CI, per-tool issues. This repo is the front door: one place to see how the tools fit together, where the collection is headed, and how they share the same design philosophy (minimal dependencies, readable terminal output, exit codes you can use in scripts).
-
-## License
-
-MIT — see the individual repositories.
 
 ---
 
