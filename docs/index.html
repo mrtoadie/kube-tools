@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kube-tools — mrtoadie's terminal-first Kubernetes toolkit</title>
+<meta name="description" content="A family of small, fast, terminal-first Kubernetes CLI tools built with Go and Charm — installable via GitHub Releases and the AUR.">
+<style>
+/* ============================================================
+   kube-tools — family page
+   Palette: GitHub Dark, same accent as mrtoadie.github.io
+   ============================================================ */
+:root {
+	--bg: #0d1117;
+	--bg-card: #161b22;
+	--bg-inset: #010409;
+	--border: #30363d;
+	--text: #c9d1d9;
+	--text-muted: #8b949e;
+	--accent: #58a6ff;
+	--green: #3fb950;
+	--red: #f85149;
+	--amber: #d29922;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+	background: var(--bg);
+	color: var(--text);
+	font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+	line-height: 1.6;
+	min-height: 100vh;
+}
+
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* ---------- hero ---------- */
+.hero {
+	border-bottom: 1px solid var(--border);
+	padding: 4rem 0 3rem;
+	text-align: center;
+}
+.hero img.logo {
+	width: 84px;
+	height: 84px;
+	margin-bottom: 1.2rem;
+}
+.hero h1 {
+	font-size: 2.2rem;
+	letter-spacing: -0.02em;
+	color: #fff;
+}
+.hero h1 .accent { color: var(--accent); }
+.hero p.tagline {
+	color: var(--text-muted);
+	font-size: 1.05rem;
+	max-width: 620px;
+	margin: 0.8rem auto 0;
+}
+.hero p.stack {
+	margin-top: 1.2rem;
+	font-size: 0.9rem;
+	color: var(--text-muted);
+}
+.hero p.stack code {
+	color: var(--accent);
+	background: var(--bg-inset);
+	border: 1px solid var(--border);
+	padding: 0.15rem 0.5rem;
+	border-radius: 6px;
+}
+
+/* ---------- tools grid ---------- */
+.tools { padding: 3rem 0 1rem; }
+.tools h2 {
+	font-size: 1.3rem;
+	color: #fff;
+	margin-bottom: 1.5rem;
+}
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: 1rem;
+}
+
+.card {
+	background: var(--bg-card);
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	padding: 1.3rem;
+	display: flex;
+	flex-direction: column;
+	transition: border-color 0.15s ease;
+}
+.card:hover { border-color: var(--accent); }
+
+.card .head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+.card h3 { font-size: 1.05rem; color: #fff; }
+.card h3 code {
+	font-family: ui-monospace, "JetBrains Mono", "Fira Code", monospace;
+	background: none;
+	padding: 0;
+	color: var(--accent);
+	font-size: 1.05rem;
+}
+.card .ver {
+	font-size: 0.75rem;
+	color: var(--text-muted);
+	background: var(--bg-inset);
+	border: 1px solid var(--border);
+	padding: 0.1rem 0.45rem;
+	border-radius: 999px;
+	white-space: nowrap;
+}
+.card p.desc {
+	margin: 0.7rem 0 0.9rem;
+	font-size: 0.9rem;
+	color: var(--text-muted);
+	flex-grow: 1;
+}
+.card .tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem;
+	margin-bottom: 0.9rem;
+}
+.card .tags span {
+	font-size: 0.72rem;
+	color: var(--text-muted);
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	padding: 0.05rem 0.4rem;
+}
+.card .links {
+	display: flex;
+	gap: 0.9rem;
+	font-size: 0.85rem;
+	border-top: 1px solid var(--border);
+	padding-top: 0.8rem;
+}
+.card .links a {
+	color: var(--accent);
+	text-decoration: none;
+	font-weight: 500;
+}
+.card .links a:hover { text-decoration: underline; }
+.card .links .sep { color: var(--border); }
+
+/* placeholder card for future tools */
+.card.placeholder { opacity: 0.55; border-style: dashed; }
+.card.placeholder h3 code { color: var(--text-muted); }
+
+/* ---------- install ---------- */
+.install { padding: 3rem 0 2rem; }
+.install h2 {
+	font-size: 1.3rem;
+	color: #fff;
+	margin-bottom: 0.5rem;
+}
+.install p { color: var(--text-muted); font-size: 0.95rem; }
+.install .cmd {
+	background: var(--bg-inset);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 1rem 1.2rem;
+	margin: 1rem 0;
+	font-family: ui-monospace, "JetBrains Mono", "Fira Code", monospace;
+	font-size: 0.9rem;
+	overflow-x: auto;
+	white-space: nowrap;
+}
+.install .cmd .prompt { color: var(--green); }
+.install .cmd .cmt { color: var(--text-muted); }
+.install .alt {
+	font-size: 0.88rem;
+	color: var(--text-muted);
+}
+.install .alt code {
+	background: var(--bg-inset);
+	border: 1px solid var(--border);
+	padding: 0.1rem 0.35rem;
+	border-radius: 6px;
+	font-size: 0.85rem;
+}
+
+/* ---------- footer ---------- */
+footer {
+	border-top: 1px solid var(--border);
+	margin-top: 3rem;
+	padding: 1.5rem 0 2.5rem;
+	text-align: center;
+	color: var(--text-muted);
+	font-size: 0.85rem;
+}
+footer a { color: var(--accent); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+	<header class="hero">
+		<img class="logo" src="logo.svg" alt="kube-tools logo: a stylized helm wheel" width="84" height="84">
+		<h1>kube<span class="accent">-tools</span></h1>
+		<p class="tagline">
+			A family of small, fast, terminal-first Kubernetes CLI tools —
+			built with Go and Charm, shipped as static binaries,
+			published on GitHub Releases and the AUR.
+		</p>
+		<p class="stack">
+			built with <code>Go</code> &nbsp;·&nbsp; <code>huh / lipgloss</code> &nbsp;·&nbsp;
+			<code>client-go</code> &nbsp;·&nbsp; deployed from <code>$HOME-lab</code>
+		</p>
+	</header>
+
+	<section class="tools">
+		<h2>The tools</h2>
+		<div class="grid">
+
+			<article class="card">
+				<div class="head">
+					<h3><code>kubecontext</code></h3>
+					<span class="ver">interactive</span>
+				</div>
+				<p class="desc">
+					Interactive Kubernetes context switcher with parallel
+					cluster health checks — reachability shown before you switch.
+					Filter with <code>/</code>, abort leaves your kubeconfig untouched.
+				</p>
+				<div class="tags">
+					<span>Go</span><span>huh</span><span>client-go</span><span>AUR</span>
+				</div>
+				<div class="links">
+					<a href="https://github.com/mrtoadie/go-kubecontext-switcher">GitHub</a>
+					<span class="sep">·</span>
+					<a href="https://aur.archlinux.org/packages/kubecontext">AUR</a>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="head">
+					<h3><code>kubediff</code></h3>
+					<span class="ver">snapshots</span>
+				</div>
+				<p class="desc">
+					Point-in-time snapshots of your cluster resources with a
+					field-precise diff — see what changed, what drifted, what an
+					upgrade touched. JSON for machines, Markdown for your wiki.
+				</p>
+				<div class="tags">
+					<span>Go</span><span>dynamic client</span><span>JSON + MD</span><span>AUR</span>
+				</div>
+				<div class="links">
+					<a href="https://github.com/mrtoadie/go-kubediff">GitHub</a>
+					<span class="sep">·</span>
+					<a href="https://aur.archlinux.org/packages/kubediff">AUR</a>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="head">
+					<h3><code>clustercheck</code></h3>
+					<span class="ver">audit</span>
+				</div>
+				<p class="desc">
+					Production readiness score for your cluster: nodes, restarts,
+					PDBs, HPAs, quotas, PSA labels, certificates — weighted checks
+					with a color-graded verdict.
+				</p>
+				<div class="tags">
+					<span>Go</span><span>client-go</span><span>score</span><span>AUR</span>
+				</div>
+				<div class="links">
+					<a href="https://github.com/mrtoadie/go-clustercheck">GitHub</a>
+					<span class="sep">·</span>
+					<a href="https://aur.archlinux.org/packages/clustercheck">AUR</a>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="head">
+					<h3><code>check-cert</code></h3>
+					<span class="ver">TLS</span>
+				</div>
+				<p class="desc">
+					TLS certificate checker for endpoints and ingress hosts —
+					expiry dates, chain validity, ANSI report. Know before your
+					browser knows.
+				</p>
+				<div class="tags">
+					<span>Go</span><span>TLS</span><span>cron-friendly</span><span>AUR</span>
+				</div>
+				<div class="links">
+					<a href="https://github.com/mrtoadie/go-check-cert">GitHub</a>
+					<span class="sep">·</span>
+					<a href="https://aur.archlinux.org/packages/check-cert">AUR</a>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="head">
+					<h3><code>velero-manager</code></h3>
+					<span class="ver">backups</span>
+				</div>
+				<p class="desc">
+					Interactive Velero backup management in the terminal — list,
+					create, delete backups and schedules without remembering
+					the CLI flags.
+				</p>
+				<div class="tags">
+					<span>Go</span><span>huh</span><span>Velero</span>
+				</div>
+				<div class="links">
+					<a href="https://github.com/mrtoadie/go-velero-manager">GitHub</a>
+				</div>
+			</article>
+
+			<!-- placeholder: keep one slot free for the next family member -->
+			<article class="card placeholder">
+				<div class="head">
+					<h3><code>next-tool</code></h3>
+					<span class="ver">tba</span>
+				</div>
+				<p class="desc">
+					Something is brewing. One more slot reserved for a future
+					family member.
+				</p>
+				<div class="tags"><span>?</span></div>
+				<div class="links"><a href="https://github.com/mrtoadie?tab=repositories">watch this space</a></div>
+			</article>
+
+		</div>
+	</section>
+
+	<section class="install">
+		<h2>Install the family</h2>
+		<p>Arch Linux users get the whole toolkit with one helper invocation:</p>
+		<div class="cmd">
+			<span class="prompt">$</span> yay -S kubecontext kubediff clustercheck check-cert
+			<span class="cmt"># or: paru -S ...</span>
+		</div>
+		<p class="alt">
+			Everyone else: grab a static binary from the
+			<a href="https://github.com/mrtoadie?tab=repositories" style="color:var(--accent)">GitHub releases</a>
+			(linux/amd64 and linux/arm64 — Raspberry Pi friendly), or
+			<code>go install</code> from source.
+		</p>
+	</section>
+
+	<footer>
+		Part of <a href="https://mrtoadie.github.io">mrtoadie.github.io</a> —
+		homelab portfolio and cluster dashboard.
+	</footer>
+
+</div>
+
+</body>
+</html>
