@@ -19,14 +19,14 @@
       <line x1="580" y1="190" x2="576" y2="194"/>
     </g>
     <!-- Cardinal handle knobs -->
-    <g fill="#87afaf">
+    <g fill="#e6edf3">
       <circle cx="734" cy="150" r="7"/>
       <circle cx="546" cy="150" r="7"/>
       <circle cx="640" cy="56"  r="7"/>
       <circle cx="640" cy="244" r="7"/>
     </g>
     <!-- Outer ring -->
-    <circle cx="640" cy="150" r="72" fill="none" stroke="#87afaf" stroke-width="6"/>
+    <circle cx="640" cy="150" r="72" fill="none" stroke="#58a6ff" stroke-width="6"/>
     <!-- Inner ring -->
     <circle cx="640" cy="150" r="26" fill="none" stroke="#e6edf3" stroke-width="6"/>
     <!-- Hub -->
@@ -36,7 +36,7 @@
   <!-- Title (ANSI 38;5;110 = #87afaf) -->
   <text x="640" y="330" text-anchor="middle"
         font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
-        font-size="64" font-weight="bold" fill="#87afaf">kube-tools</text>
+        font-size="64" font-weight="bold" fill="#58a6ff">kube-tools</text>
 
   <!-- Subtitle -->
   <text x="640" y="372" text-anchor="middle"
