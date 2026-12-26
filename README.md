@@ -24,25 +24,25 @@ All tools:
 
 ## The tools
 
-### [go-clustercheck](https://github.com/mrtoadie/go-clustercheck) — Production readiness, scored
+### [clustercheck](https://github.com/mrtoadie/go-clustercheck) — Production readiness, scored
 
 Audits a cluster across ~11 weighted categories (control-plane health, pod restarts, PDBs, quotas, PSA labels, PV hygiene, backups …) and produces a color-graded readiness score, as terminal output or Markdown report.
 
 [![clustercheck-release](https://img.shields.io/github/v/release/mrtoadie/go-clustercheck?style=flat-square&label=release)](https://github.com/mrtoadie/go-clustercheck/releases) [![clustercheck-downloads](https://img.shields.io/github/downloads/mrtoadie/go-clustercheck/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-clustercheck/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-clustercheck?label=Stars&style=flat-square&logo=github&logoColor=white) [![Last release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrtoadie%2Fgo-clustercheck%2Fbadges%2Fbadge.json&style=flat-square&logo=github)](https://github.com/mrtoadie/go-clustercheck/releases)
 
-### [go-kubediff](https://github.com/mrtoadie/go-kubediff) — Snapshot & compare
+### [kubediff](https://github.com/mrtoadie/go-kubediff) — Snapshot & compare
 
 Takes point-in-time snapshots of your cluster's workloads and diffs the two most recent ones — spot drift, unintended changes and renegade rollouts before they bite.
 
 [![kubediff-release](https://img.shields.io/github/v/release/mrtoadie/go-kubediff?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubediff/releases) [![kubediff-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubediff/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubediff/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-kubediff?label=Stars&style=flat-square&logo=github&logoColor=white) [![Last release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrtoadie%2Fgo-kubediff%2Fbadges%2Fbadge.json&style=flat-square&logo=github)](https://github.com/mrtoadie/go-kubediff/releases)
 
-### [go-kubecontext-switcher](https://github.com/mrtoadie/go-kubecontext-switcher) — Contexts, without the typing
+### [kubecontext-switcher](https://github.com/mrtoadie/go-kubecontext-switcher) — Contexts, without the typing
 
 An interactive selector (Charm `huh`) for your kubeconfig contexts: list, pick, switch — faster than `kubectl config use-context`, friendlier than muscle memory.
 
 [![kubecontext-release](https://img.shields.io/github/v/release/mrtoadie/go-kubecontext-switcher?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) [![kubecontext-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubecontext-switcher/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-kubecontext-switcher?label=Stars&style=flat-square&logo=github&logoColor=white) [![Last release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrtoadie%2Fgo-kubecontext-switcher%2Fbadges%2Fbadge.json&style=flat-square&logo=github)](https://github.com/mrtoadie/go-kubecontext-switcher/releases)
 
-### [go-velero-manager](https://github.com/mrtoadie/go-velero-manager) — Backups under control
+### [velero-manager](https://github.com/mrtoadie/go-velero-manager) — Backups under control
 
 Interactive management for Velero backups and schedules: browse, trigger, edit retention, separate manual vs. scheduled backups — all from one TUI.
 
