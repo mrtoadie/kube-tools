@@ -48,8 +48,16 @@ Interactive management for Velero backups and schedules: browse, trigger, edit r
 
 [![veleromanager-release](https://img.shields.io/github/v/release/mrtoadie/go-velero-manager?style=flat-square&label=release)](https://github.com/mrtoadie/go-velero-manager/releases) [![veleromanager-downloads](https://img.shields.io/github/downloads/mrtoadie/go-velero-manager/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-velero-manager/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-velero-manager?label=Stars&style=flat-square&logo=github&logoColor=white) [![Last release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrtoadie%2Fgo-velero-manager%2Fbadges%2Fbadge.json&style=flat-square&logo=github)](https://github.com/mrtoadie/go-velero-manager/releases)
 
-<!-- ### Next tool — coming soon
-Description. -->
+## Tested on
+
+Developed on **Arch Linux** with **k3s** and **minikube** as reference environments.
+
+| Platform                                                                                                                       | Notes                                    |
+| ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------- |
+| ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)               | Primary development environment (x86_64) |
+| ![minikube](https://img.shields.io/badge/minikube-326CE5?style=flat-square&logo=kubernetes&logoColor=white)                    | Local single-node testing                |
+| ![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)                                     | Multi-node Raspberry Pi 4 cluster        |
+| ![Raspberry Pi OS](https://img.shields.io/badge/Raspberry%20Pi%20OS-A22846?style=flat-square&logo=raspberrypi&logoColor=white) | ARM64                                    |
 
 ## Quick start
 
