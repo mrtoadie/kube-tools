@@ -38,7 +38,7 @@ Takes point-in-time snapshots of your cluster's workloads and diffs the two most
 
 ### [kubecontext-switcher](https://github.com/mrtoadie/go-kubecontext-switcher) — Contexts, without the typing
 
-An interactive selector (Charm `huh`) for your kubeconfig contexts: list, pick, switch — faster than `kubectl config use-context`, friendlier than muscle memory.
+An interactive selector for your kubeconfig contexts: list, pick, switch — faster than `kubectl config use-context`, friendlier than muscle memory.
 
 [![kubecontext-release](https://img.shields.io/github/v/release/mrtoadie/go-kubecontext-switcher?style=flat-square&label=release)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) [![kubecontext-downloads](https://img.shields.io/github/downloads/mrtoadie/go-kubecontext-switcher/total?style=flat-square&label=downloads)](https://github.com/mrtoadie/go-kubecontext-switcher/releases) ![GitHub Repo stars](https://img.shields.io/github/stars/mrtoadie/go-kubecontext-switcher?label=Stars&style=flat-square&logo=github&logoColor=white) [![Last release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrtoadie%2Fgo-kubecontext-switcher%2Fbadges%2Fbadge.json&style=flat-square&logo=github)](https://github.com/mrtoadie/go-kubecontext-switcher/releases)
 
